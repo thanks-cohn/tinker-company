@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "TC-CHUTE-RG-20261220-002",
+  "inventory_date": "2026-12-20",
+  "source_repository": "thanks-cohn/chute",
+  "destination_repository": "thanks-cohn/tinker-company",
+  "destination_prefix": "chutey-project/",
+  "repository_visibility": "public",
+  "release_listings_removed": false,
+  "archive_verified": false,
+  "notes": "Release descriptions, names, source tags, associated commits and GitHub-reported asset checksums preserved in this JSON. Binary assets are NOT backed up into tinker-company until a verified download and commit is completed. Never delete source release listings before verifying all files.",
+  "releases": [
+    {
+      "disposition": "archive_pending_verified_binary_backup",
+      "release_id": 433830638,
+      "release_title": "CHUTE matched Windows + Chrome TEST | 2026-11-04 05:29 CST",
+      "release_url": "https://github.com/thanks-cohn/chute/releases/tag/chute-test-20261104-0529-CST",
+      "tag": "chute-test-20261104-0529-CST",
+      "tag_ref": {
+        "object_type": "commit",
+        "object_sha": "b0727d56f89484d110fe7b1d24e12ba9bf476611",
+        "commit_sha": "b0727d56f89484d110fe7b1d24e12ba9bf476611"
+      },
+      "published_at": "2026-11-04T11:31:38Z",
+      "created_at": "2026-11-04T11:04:21Z",
+      "draft": false,
+      "prerelease": true,
+      "release_body_markdown": "# CHUTE Windows + Chrome matched TEST build — 2026-11-04 05:29 CST\n\nPinned source commit: `b0727d56f89484d110fe7b1d24e12ba9bf476611`\n\nIncludes the paired Windows Explorer test EXE and Chrome package from [successful paired build #41818438528](https://github.com/thanks-cohn/chute/actions/runs/41818438528). Check `SHA256SUMS.txt` and `INSTALL-AND-EVIDENCE.md` before installation. This is a **TEST** build, not a claim that the live Windows desktop or cross-cloud integration has been fully validated.\n\nThis release is pinned to the existing tested commit rather than the later release-workflow bookkeeping commits. Keep the native companion and extension versions matched.\n",
+      "target_commitish": "b0727d56f89484d110fe7b1d24e12ba9bf476611",
+      "asset_backup_verified": false,
+      "assets": [
+        {
+          "github_asset_id": 709255006,
+          "name": "chute-chrome-2.6.1.zip",
+          "size_bytes": 87354,
+          "github_reported_digest": "sha256:5b2f6a6ff1215bf91a8f6a16e3e01369b93f6a5a9719a91787b236ba623302e1",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-test-20261104-0529-CST/chute-chrome-2.6.1.zip",
+          "desired_repository_path": "chutey-project/archive/chute-test-20261104-0529-CST/chute-chrome-2.6.1.zip",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 709254996,
+          "name": "Chute-Windows-Explorer-TEST.exe",
+          "size_bytes": 31167034,
+          "github_reported_digest": "sha256:c193fe77cc3e7db9fa1b661f98fc3416ad42067b9b86bd496e2f00ed0cc4944b",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-test-20261104-0529-CST/Chute-Windows-Explorer-TEST.exe",
+          "desired_repository_path": "chutey-project/archive/chute-test-20261104-0529-CST/Chute-Windows-Explorer-TEST.exe",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 709255005,
+          "name": "INSTALL-AND-EVIDENCE.md",
+          "size_bytes": 11196,
+          "github_reported_digest": "sha256:2140ac2c4e7aea387f65ce7b9cf5786a9dc7a322882ca15bf47ded141f4d5839",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-test-20261104-0529-CST/INSTALL-AND-EVIDENCE.md",
+          "desired_repository_path": "chutey-project/archive/chute-test-20261104-0529-CST/INSTALL-AND-EVIDENCE.md",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 709255007,
+          "name": "SHA256SUMS.txt",
+          "size_bytes": 365,
+          "github_reported_digest": "sha256:f5683725e805a17ceeeff78ea51be531b76256c75ddccffd9dfe78aa5eb260c0",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-test-20261104-0529-CST/SHA256SUMS.txt",
+          "desired_repository_path": "chutey-project/archive/chute-test-20261104-0529-CST/SHA256SUMS.txt",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 709255004,
+          "name": "SOURCE-COMMIT.txt",
+          "size_bytes": 42,
+          "github_reported_digest": "sha256:fdbcd260cf47108e98656dd03aa4715c74ff581e2615e92ea3259b90567045c6",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-test-20261104-0529-CST/SOURCE-COMMIT.txt",
+          "desired_repository_path": "chutey-project/archive/chute-test-20261104-0529-CST/SOURCE-COMMIT.txt",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        }
+      ]
+    },
+    {
+      "disposition": "retain_public_stable",
+      "release_id": 433527238,
+      "release_title": "Chute v2.6.1 — November 3 Working Pair",
+      "release_url": "https://github.com/thanks-cohn/chute/releases/tag/chute-v2.6.1-main-upgrades-2026-11-03-working",
+      "tag": "chute-v2.6.1-main-upgrades-2026-11-03-working",
+      "tag_ref": {
+        "object_type": "tag",
+        "object_sha": "123930a8be31efe8595dcebd2502eda8afaf15f6",
+        "commit_sha": "8fc7a3f698632ffa42f2f14db59fa5be7d271e86"
+      },
+      "published_at": "2026-11-04T04:53:00Z",
+      "created_at": "2026-11-04T04:37:02Z",
+      "draft": false,
+      "prerelease": false,
+      "release_body_markdown": "## Chute v2.6.1 — November 3 confirmed working pair\n\n**Windows companion:** `Chute-Setup.exe` — exact build from Actions run 41770688623.\n**Chrome MV3 extension:** `Chute-Chrome-Working-2.6.1.zip` — exact matching build from run 41770688602.\n**Source tag:** `chute-v2.6.1-main-upgrades-2026-11-03-working`.\n**Pinned commit:** `8fc7a3f698632ffa42f2f14db59fa5be7d271e86`.\n**Source development branch:** `chute-main-2.6.1-upgrades-2026-11-03`.\n\nThis is the **user-confirmed working Windows executable and matching Chrome worker**, with passing Windows installation/native host, Linux and worker boot checks (41770688697).\n\n**After this checkpoint**, main also received a Shelf-only patch to suppress internal Open status messages and load thumbnail previews from visible icon containers, plus cleaner vector fallback icons. That Shelf patch is part of main; it does not modify the pinned companion executable. For those UI fixes, load the extension folder from current main instead of the older bundled Chrome ZIP.\n\nDo not confuse this build with the older public `chute-windows-v2.6.1-rc1`.\nBack up your installed Chute.exe and %USERPROFILE%\\Chute before replacing anything.\n",
+      "target_commitish": "main",
+      "asset_backup_verified": false,
+      "assets": [
+        {
+          "github_asset_id": 708280298,
+          "name": "Chute-Chrome-Working-2.6.1.zip",
+          "size_bytes": 60878,
+          "github_reported_digest": "sha256:f71589f45e730aff06dbd7aa73426acc80b670179cc30a6df0d7fcde0da1e9b6",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip",
+          "desired_repository_path": "chutey-project/stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708280289,
+          "name": "Chute-Chrome-Working-2.6.1.zip.sha256",
+          "size_bytes": 97,
+          "github_reported_digest": "sha256:0841a3dd0638798512b4b6ea9637578e29f7c546d78da0780ce6d207ae1fbc22",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip.sha256",
+          "desired_repository_path": "chutey-project/stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip.sha256",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708280287,
+          "name": "Chute-Setup.exe",
+          "size_bytes": 18157990,
+          "github_reported_digest": "sha256:b61c083d8a637b129526410807b2a20441f2a1d1e2eb8527132f7b41adc98726",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe",
+          "desired_repository_path": "chutey-project/stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708280295,
+          "name": "Chute-Setup.exe.sha256",
+          "size_bytes": 83,
+          "github_reported_digest": "sha256:47299071712ee79a58a76bdbc7d878a23bb9caa932ffe02e600d9985ef24106a",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe.sha256",
+          "desired_repository_path": "chutey-project/stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe.sha256",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        }
+      ]
+    },
+    {
+      "disposition": "archive_pending_verified_binary_backup",
+      "release_id": 433711977,
+      "release_title": "Chutey — Working Worker + Explorer (November 4 TEST)",
+      "release_url": "https://github.com/thanks-cohn/chute/releases/tag/chutey-worker-1142026",
+      "tag": "chutey-worker-1142026",
+      "tag_ref": {
+        "object_type": "tag",
+        "object_sha": "0736dc1bd057b25788cf70cf970fb62a560fc202",
+        "commit_sha": "018917e261dc1d6482e89d4bfb464667713c6dc3"
+      },
+      "published_at": "2026-11-04T09:00:18Z",
+      "created_at": "2026-11-04T09:00:13Z",
+      "draft": false,
+      "prerelease": true,
+      "release_body_markdown": "## Chutey November 4 — working worker + Windows Explorer test pair\n\n- Tag: chutey-worker-1142026\n- Snapshot commit: 018917e261dc1d6482e89d4bfb464667713c6dc3\n- Verified matching EXE and Chrome extension build source: a6214d494e4db89f765717b85ac03f69391b454a\n- Successful Actions run: https://github.com/thanks-cohn/chute/actions/runs/41795692460\n- Source snapshot folder: worker-1142026/ (not installed by Chrome)\n- The release includes the compiled Windows Explorer test companion, a matching Chrome extension ZIP, a source-snapshot ZIP and SHA256 checksums.\n\nThis is a working **P0-A Windows Explorer TEST prerelease**, not a new stable latest or a claim that local write, clipboard, full directory transfer, or all live-site drag paths are implemented.\n\nInstall the Windows test EXE and unpacked Chrome extension as a matched pair. Back up existing Chutey data before replacing installed binaries, avoid running different Chutey extension versions simultaneously, and preserve the prior stable release.\n",
+      "target_commitish": "main",
+      "asset_backup_verified": false,
+      "assets": [
+        {
+          "github_asset_id": 708890626,
+          "name": "chute-chrome-2.6.1.zip",
+          "size_bytes": 74338,
+          "github_reported_digest": "sha256:c178b6cbcb70177d890291970377c786f5d3ca6afc7866a8cf2c19099f79327a",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/chute-chrome-2.6.1.zip",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/chute-chrome-2.6.1.zip",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708890630,
+          "name": "Chute-Windows-Explorer-TEST.exe",
+          "size_bytes": 37200155,
+          "github_reported_digest": "sha256:1bb185df321f4b5a292d1a311a1ce83a6cfba9da61988c776224138f1ad8b4c0",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/Chute-Windows-Explorer-TEST.exe",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/Chute-Windows-Explorer-TEST.exe",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708890628,
+          "name": "Chutey-Worker-1142026-source.zip",
+          "size_bytes": 54440,
+          "github_reported_digest": "sha256:84c2e641400ca1053d2ae0b5d2fb22070d09bf2c941d632d72f78ba145860085",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/Chutey-Worker-1142026-source.zip",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/Chutey-Worker-1142026-source.zip",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708890629,
+          "name": "PAIRED-BUILD-SOURCE.txt",
+          "size_bytes": 42,
+          "github_reported_digest": "sha256:40f41c09551317d370ad076a978083cddd0b83bc4461c24c2ea71a32d9307d12",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/PAIRED-BUILD-SOURCE.txt",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/PAIRED-BUILD-SOURCE.txt",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708890627,
+          "name": "SHA256SUMS.txt",
+          "size_bytes": 286,
+          "github_reported_digest": "sha256:9f912e31a6950357ee7f19f87f08e80081071186627929cb99168384febefaab",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/SHA256SUMS.txt",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/SHA256SUMS.txt",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 708890642,
+          "name": "WORKER-SNAPSHOT-COMMIT.txt",
+          "size_bytes": 41,
+          "github_reported_digest": "sha256:a1ffadd55dbbdba6c1fe0e45675d47a394cc5311d7578b0d14e403893a2db4b8",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chutey-worker-1142026/WORKER-SNAPSHOT-COMMIT.txt",
+          "desired_repository_path": "chutey-project/archive/chutey-worker-1142026/WORKER-SNAPSHOT-COMMIT.txt",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        }
+      ]
+    },
+    {
+      "disposition": "archive_pending_verified_binary_backup",
+      "release_id": 379586825,
+      "release_title": "Chute for Windows v2.6.1 RC1",
+      "release_url": "https://github.com/thanks-cohn/chute/releases/tag/chute-windows-v2.6.1-rc1",
+      "tag": "chute-windows-v2.6.1-rc1",
+      "tag_ref": {
+        "object_type": "commit",
+        "object_sha": "deb9bdbaba594e493092f498916cdfd269c6cd3b",
+        "commit_sha": "deb9bdbaba594e493092f498916cdfd269c6cd3b"
+      },
+      "published_at": "2026-08-31T07:51:10Z",
+      "created_at": "2026-08-31T07:49:44Z",
+      "draft": false,
+      "prerelease": true,
+      "release_body_markdown": "﻿# Chute for Windows v2.6.1 RC1\r\n\r\nTest companion for Chute extension 2.6.1.\r\n\r\nThis build keeps the fixed Chrome Web Store extension ID authorized and also discovers loaded unpacked copies of the Chute repository, whatever valid extension ID Chrome assigned them. Discovered Chute IDs are persisted into the native messaging host allow-list and refreshed while the companion is running.\r\n\r\nThe CI smoke test creates a random unpacked Chute ID, verifies that it is accepted by the installed native host, kills Chute.exe, and verifies that the native host revives the local bridge on 127.0.0.1:17891.\r\n\r\nNo Python installation, administrator account, or Windows Service is required.\r\n\r\nThis executable is currently unsigned, so Windows SmartScreen may display an Unknown Publisher warning.\r\n",
+      "target_commitish": "deb9bdbaba594e493092f498916cdfd269c6cd3b",
+      "asset_backup_verified": false,
+      "assets": [
+        {
+          "github_asset_id": 711648318,
+          "name": "Chute-Setup.exe",
+          "size_bytes": 31172756,
+          "github_reported_digest": "sha256:8a6a534982401e76719c05e57cb75c78cf20e27f977d2a7c75ac9d2c85c831ee",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-windows-v2.6.1-rc1/Chute-Setup.exe",
+          "desired_repository_path": "chutey-project/archive/chute-windows-v2.6.1-rc1/Chute-Setup.exe",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 711648317,
+          "name": "Chute-Setup.exe.sha256",
+          "size_bytes": 83,
+          "github_reported_digest": "sha256:9883f06617e002788c7bc725fd07745e0a160f3c4523ba10399053b54aa0300d",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-windows-v2.6.1-rc1/Chute-Setup.exe.sha256",
+          "desired_repository_path": "chutey-project/archive/chute-windows-v2.6.1-rc1/Chute-Setup.exe.sha256",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        }
+      ]
+    },
+    {
+      "disposition": "archive_pending_verified_binary_backup",
+      "release_id": 378058346,
+      "release_title": "Chute for Windows v2.6.0 RC1",
+      "release_url": "https://github.com/thanks-cohn/chute/releases/tag/chute-windows-v2.6.0-rc1",
+      "tag": "chute-windows-v2.6.0-rc1",
+      "tag_ref": {
+        "object_type": "commit",
+        "object_sha": "0498cf592df26a6f7ea911a2a0f45310ddd83e3b",
+        "commit_sha": "0498cf592df26a6f7ea911a2a0f45310ddd83e3b"
+      },
+      "published_at": "2026-08-27T19:05:52Z",
+      "created_at": "2026-08-27T19:04:29Z",
+      "draft": false,
+      "prerelease": true,
+      "release_body_markdown": "﻿# Chute for Windows v2.6.0 RC1\r\n\r\nWindows companion for Chute 2.6.0.\r\n\r\nDownload Chute-Setup.exe and double-click once. Chute installs for the current Windows user, creates %USERPROFILE%\\Chute, and starts the local bridge on 127.0.0.1:17891.\r\n\r\nChute also registers a narrow Chrome Native Messaging host under the current user. The extension uses it only to wake/restart the local Chute bridge and to perform an explicit user-requested complete uninstall. The native host does not carry basket files; normal Chute data remains on the loopback bridge.\r\n\r\nNo Python installation, administrator account, or Windows Service is required.\r\n\r\nThe installer also registers Chute in the current user's Windows uninstall list. Local Chute history is preserved by default during uninstall unless the user explicitly chooses to delete it.\r\n\r\nThis executable is currently unsigned, so Windows SmartScreen may display an Unknown Publisher warning.\r\n",
+      "target_commitish": "0498cf592df26a6f7ea911a2a0f45310ddd83e3b",
+      "asset_backup_verified": false,
+      "assets": [
+        {
+          "github_asset_id": 537636673,
+          "name": "Chute-Setup.exe",
+          "size_bytes": 17906169,
+          "github_reported_digest": "sha256:61b8e03ebacdf2acc7f8cf976e6d4ca150b4880a0fc42136d51330c3158bfefa",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-windows-v2.6.0-rc1/Chute-Setup.exe",
+          "desired_repository_path": "chutey-project/archive/chute-windows-v2.6.0-rc1/Chute-Setup.exe",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        },
+        {
+          "github_asset_id": 537636672,
+          "name": "Chute-Setup.exe.sha256",
+          "size_bytes": 83,
+          "github_reported_digest": "sha256:304a228aedd39edd4736d651bb4426430da0f428d561c63612874c8e0b5d0cf7",
+          "original_download_url": "https://github.com/thanks-cohn/chute/releases/download/chute-windows-v2.6.0-rc1/Chute-Setup.exe.sha256",
+          "desired_repository_path": "chutey-project/archive/chute-windows-v2.6.0-rc1/Chute-Setup.exe.sha256",
+          "copied_into_company_repository": false,
+          "independent_sha256_verified": false
+        }
+      ]
+    }
+  ]
+}
