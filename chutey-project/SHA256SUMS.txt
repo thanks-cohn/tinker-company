@@ -1,0 +1,21 @@
+# GitHub-reported release-asset SHA-256 checksums; NOT independently verified after download.
+# Run from within chutey-project/: sha256sum -c SHA256SUMS.txt
+5b2f6a6ff1215bf91a8f6a16e3e01369b93f6a5a9719a91787b236ba623302e1  archive/chute-test-20261104-0529-CST/chute-chrome-2.6.1.zip
+c193fe77cc3e7db9fa1b661f98fc3416ad42067b9b86bd496e2f00ed0cc4944b  archive/chute-test-20261104-0529-CST/Chute-Windows-Explorer-TEST.exe
+2140ac2c4e7aea387f65ce7b9cf5786a9dc7a322882ca15bf47ded141f4d5839  archive/chute-test-20261104-0529-CST/INSTALL-AND-EVIDENCE.md
+f5683725e805a17ceeeff78ea51be531b76256c75ddccffd9dfe78aa5eb260c0  archive/chute-test-20261104-0529-CST/SHA256SUMS.txt
+fdbcd260cf47108e98656dd03aa4715c74ff581e2615e92ea3259b90567045c6  archive/chute-test-20261104-0529-CST/SOURCE-COMMIT.txt
+f71589f45e730aff06dbd7aa73426acc80b670179cc30a6df0d7fcde0da1e9b6  stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip
+0841a3dd0638798512b4b6ea9637578e29f7c546d78da0780ce6d207ae1fbc22  stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Chrome-Working-2.6.1.zip.sha256
+b61c083d8a637b129526410807b2a20441f2a1d1e2eb8527132f7b41adc98726  stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe
+47299071712ee79a58a76bdbc7d878a23bb9caa932ffe02e600d9985ef24106a  stable/chute-v2.6.1-main-upgrades-2026-11-03-working/Chute-Setup.exe.sha256
+c178b6cbcb70177d890291970377c786f5d3ca6afc7866a8cf2c19099f79327a  archive/chutey-worker-1142026/chute-chrome-2.6.1.zip
+1bb185df321f4b5a292d1a311a1ce83a6cfba9da61988c776224138f1ad8b4c0  archive/chutey-worker-1142026/Chute-Windows-Explorer-TEST.exe
+84c2e641400ca1053d2ae0b5d2fb22070d09bf2c941d632d72f78ba145860085  archive/chutey-worker-1142026/Chutey-Worker-1142026-source.zip
+40f41c09551317d370ad076a978083cddd0b83bc4461c24c2ea71a32d9307d12  archive/chutey-worker-1142026/PAIRED-BUILD-SOURCE.txt
+9f912e31a6950357ee7f19f87f08e80081071186627929cb99168384febefaab  archive/chutey-worker-1142026/SHA256SUMS.txt
+a1ffadd55dbbdba6c1fe0e45675d47a394cc5311d7578b0d14e403893a2db4b8  archive/chutey-worker-1142026/WORKER-SNAPSHOT-COMMIT.txt
+8a6a534982401e76719c05e57cb75c78cf20e27f977d2a7c75ac9d2c85c831ee  archive/chute-windows-v2.6.1-rc1/Chute-Setup.exe
+9883f06617e002788c7bc725fd07745e0a160f3c4523ba10399053b54aa0300d  archive/chute-windows-v2.6.1-rc1/Chute-Setup.exe.sha256
+61b8e03ebacdf2acc7f8cf976e6d4ca150b4880a0fc42136d51330c3158bfefa  archive/chute-windows-v2.6.0-rc1/Chute-Setup.exe
+304a228aedd39edd4736d651bb4426430da0f428d561c63612874c8e0b5d0cf7  archive/chute-windows-v2.6.0-rc1/Chute-Setup.exe.sha256
