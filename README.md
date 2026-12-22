@@ -2,10 +2,16 @@
 
 Corporate engineering records, product direction and release governance.
 
+**Company use only. All rights reserved.** Public availability does not grant permission to use company ideas or materials. See the [repository-wide proprietary rights notice](RIGHTS.md).
+
 ## Company direction
 
 - [Composable Utility Ecosystem](engineering/architecture/2026-12-21-composable-utility-ecosystem.md) — company product philosophy, low-ticket/free product strategy, Chutey worker vision, durable extension boundaries, capability interoperability, trust and delivery roadmap.
 - [Ecosystem Work-Order Checklist](engineering/architecture/ECOSYSTEM-WORK-ORDER-CHECKLIST.md) — engineering and release acceptance baseline for future utility work.
+
+## Product proposals
+
+- [Atlas — Unified personal workspace and federated visual search](engineering/proposals/atlas/2026-12-22-atlas-federated-visual-search.md) — flagship local/cloud reverse image search, portable indexes and planned device federation.
 
 ## Existing engineering records
 
