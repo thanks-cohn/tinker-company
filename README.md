@@ -6,6 +6,8 @@ Corporate engineering records, product direction and release governance.
 
 ## Company direction
 
+- [nuOS — Interoperability, compatibility and enduring utility standard](engineering/architecture/2026-12-24-nuos-interoperability-standard.md) — proposed shared API contracts, product portfolio, portable computing environment and long-term commercial strategy.
+
 - [Composable Utility Ecosystem](engineering/architecture/2026-12-21-composable-utility-ecosystem.md) — company product philosophy, low-ticket/free product strategy, Chutey worker vision, durable extension boundaries, capability interoperability, trust and delivery roadmap.
 - [Ecosystem Work-Order Checklist](engineering/architecture/ECOSYSTEM-WORK-ORDER-CHECKLIST.md) — engineering and release acceptance baseline for future utility work.
 
