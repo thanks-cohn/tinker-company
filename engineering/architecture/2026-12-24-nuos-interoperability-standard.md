@@ -8,6 +8,20 @@ Company use only. All rights reserved. Public visibility does not grant permissi
 
 Reduce the recurring cost of digital living by providing eight to ten independently useful, affordable, interoperable applications covering common personal and professional workflows. Build the operating environment from applications inward. nuOS is a portable computing environment above host operating systems, not initially a replacement kernel. Sell continuity rather than obsolescence: preserve user investments while incorporating successive technology waves, including AI, agents, storage and remote computing. Target demonstrated customer expenditure and unmet needs, not trends alone. Adoption and profitability are objectives, not guarantees.
 
+## The new paradigm: a transportable desktop
+
+The founder's dream is a fully transportable, portable desktop experience delivered through a browser and the addition of only a handful of extensions. The physical computer should become an interchangeable host rather than the permanent home of a user's digital life. A user should be able to move between compatible Windows, Linux, macOS and Chromebook environments, restore their authorized workspace, and continue working with familiar tools, documents, layouts and workflows. Remote sessions and optional native workers extend this model when browser capabilities are insufficient.
+
+The emerging paradigm combines AI-assisted software development, mature reusable software foundations, standardized browser runtimes and stable application contracts. It changes the economics of building a productivity ecosystem: small teams can assemble substantial applications rapidly, then spend their engineering effort on security, interoperability, testing, fidelity and longevity instead of repeatedly building infrastructure from scratch.
+
+**Early evidence (founder-reported): PaintX and Certified! were each developed to a substantial working foundation in one day.** PaintX's foundation is considered complete by the founder; Certified! is mostly complete. These milestones illustrate the potential speed of the development approach, not proof of production readiness, independent qualification or a universally repeatable one-day delivery schedule. Existing foundation licenses and upstream provenance must be respected.
+
+The opportunity is to compound this speed through shared, stable interfaces: each new application should integrate with the existing ecosystem without requiring a new desktop, incompatible file formats or bespoke integrations with every other application. The browser and its extensions form the common delivery environment; a dependency-light JS/TS core preserves application behavior, while C, Rust and selectively C++ support native workers and desktop services where necessary.
+
+A portable nuOS workspace should preserve application identifiers and versions, document and asset references, authorized storage connections, preferences, layout, and recoverable session state through documented, versioned workspace manifests and optional encrypted synchronization or user-controlled export/import. Credentials and device-specific permissions must not be copied indiscriminately; users reauthorize where necessary. Large or remote assets remain subject to availability, bandwidth and permission constraints. Running remote processes may require reconnection rather than migration. Browser and extension compatibility must be verified explicitly.
+
+The commercial goal is to reduce the cost of everyday computing while making each new generation of technology accessible through the same dependable environment. Users should be able to adopt a new AI provider, storage service, professional tool or remote computing workflow without sacrificing their existing investment in applications or data. nuOS should remain useful independently of its optional online services.
+
 ## Portfolio and status
 
 Founder-reported status, not independent release certification:
